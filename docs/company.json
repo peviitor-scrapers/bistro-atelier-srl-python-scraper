@@ -1,0 +1,13 @@
+{
+  "id": "26210553",
+  "company": "BISTRO ATELIER SRL",
+  "brand": null,
+  "status": "activ",
+  "location": [
+    "Cluj-Napoca"
+  ],
+  "website": [],
+  "career": [],
+  "scraperFile": "https://github.com/peviitor-scrapers/bistro-atelier-srl-python-scraper/actions/workflows/job-seeker-ro-spider.yml",
+  "lastScraped": "2026-12-02T17:51:45Z"
+}
